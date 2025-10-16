@@ -1,6 +1,8 @@
 # Voicebook - Voice Cloning App
 
 A full-stack application that allows users to clone voices from audio samples and synthesize speech using AI. Built with FastAPI backend and Next.js frontend.
+<img width="1268" height="750" alt="image" src="https://github.com/user-attachments/assets/3dc977b3-4a68-46c6-ab74-078f9df36c9d" />
+
 
 ## Features
 
